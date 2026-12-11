@@ -1,7 +1,9 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/BuddyChewChew/tubi-scraper/refs/heads/main/tubi_epg.xml"
-# Generated on 2026-12-10T14:23:55.735526+00:00
+# Generated on 2026-12-11T09:11:36.276523+00:00
 #EXTINF:-1 tvg-id="687450" tvg-logo="https://canvas-lb.tubitv.com/opts/nFlppDwdl5Z3Zg==/336146fe-7a27-4e45-ac1c-b4d57c74ca6c/CHgQeDoFMS4xLjlAAQ==" group-title="Local News",25 News KXXV / KRHD
 https://live-manifest.production-public.tubi.io/live/0db2988e-37ba-47a8-9db9-067b4ec49c5f/playlist.m3u8
+#EXTINF:-1 tvg-id="400000308" tvg-logo="https://canvas-lb.tubitv.com/opts/QUTXpvjZjZvzOA==/942a5824-5cf2-4cee-934a-2e2206385093/CHgQeDoFMS4xLjlAAQ==" group-title="Movie Channels",50 Cent Action
+https://live-manifest.production-public.tubi.io/live/4a852e5b-836b-40d9-83c6-f7f7ce2ea368/playlist.m3u8
 #EXTINF:-1 tvg-id="400000096" tvg-logo="https://canvas-lb.tubitv.com/opts/PkGioxw_qoRs4Q==/f96dfd36-d049-4c63-ae07-410f192f18b6/CHgQeDoFMS4xLjlAAQ==" group-title="True Crime",A&E Crime 360
 https://live-manifest.production-public.tubi.io/live/520220a7-f8c9-488b-b311-0654a1d3c1b8/playlist.m3u8
 #EXTINF:-1 tvg-id="618762" tvg-logo="https://canvas-lb.tubitv.com/opts/UE7AlcHTNh1JbA==/a3419933-ef7c-435f-a963-10be102b0dcd/CHgQeDoFMS4xLjlAAQ==" group-title="National News",ABC News Live
